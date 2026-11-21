@@ -9,7 +9,7 @@
 
 **Research engineer** — ~8 years taking models and agents from research to production. Columbia MS Data Science (Dec 2026).
 
-I work on **post-training** (SFT, GRPO, DPO), **evaluation harnesses**, **world models**, **causal inference**, **mechanistic interpretability**, and **multi-agent systems**. Public experiments over demos. Results (including failures) stay public.
+I work across AI, ML, and data science. Currently curious about post-training (SFT, GRPO, DPO), evaluation harnesses, world models, causal inference, mechanistic interpretability, and multi-agent systems. Public experiments over demos. Results (including failures) stay public.
 
 Open to research engineering and applied scientist roles.
 
