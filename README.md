@@ -3,7 +3,8 @@ Prabakaran Chandran (PraCha)
 Research Engineer · Applied Scientist (AI / ML / Data Science) · Engineer (AI / ML / Data Science)
 
 SEO keywords: research engineer, applied scientist, AI engineer, ML engineer, data scientist,
-data science engineer, AI ML data science, evaluation harness, post-training, GRPO, SFT, DPO,
+data science engineer, AI ML data science, AI product, ML product, geospatial data products,
+document AI, agentic platform, evaluation harness, post-training, GRPO, SFT, DPO,
 causal discovery, agentic systems, foundation model engineering, cost-to-outcome,
 two frontiers of intelligence, Columbia MS Data Science, Bay Area AI jobs
 -->
@@ -32,17 +33,19 @@ two frontiers of intelligence, Columbia MS Data Science, Bay Area AI jobs
 ![Columbia MS DS](https://img.shields.io/badge/🎓-Columbia%20MS%20DS%20·%20Dec%202026-B9D9EB?style=flat-square&labelColor=274C77)
 ![Open to work](https://img.shields.io/badge/🟢-Open%20to%20RE%20·%20AS%20·%20Engineer%20(AI%20%2F%20ML%20%2F%20DS)-1B7F5A?style=flat-square)
 ![Bay Area](https://img.shields.io/badge/📍-Bay%20Area%20bound-5C6BC0?style=flat-square)
+![Product](https://img.shields.io/badge/📦-Product%20%26%20programs-5D4037?style=flat-square)
 ![Public experiments](https://img.shields.io/badge/🧪-Public%20experiments%20%3E%20demos-6D4C41?style=flat-square)
 
 </div>
 
 ---
 
-**Pitch.** I work where research, science, and engineering meet — across **AI, ML, and data science**.
+**Pitch.** I work where research, science, engineering, and **product** meet — across **AI, ML, and data science**.
 
 - **Research Engineer** — raise what models can do: post-training, discovery, world models, capability evals.
 - **Applied Scientist (AI / ML / Data Science)** — turn questions into measured experiments and honest results.
 - **Engineer (AI / ML / Data Science)** — ship harnesses, agents, and decision systems that hit a real outcome at the right cost.
+- **Product** — sit with users, define what ships, and carry models into products and programs people actually use.
 
 Same loop both ways: define a measurable target, run, read the traces, improve. Public experiments over demos.
 
@@ -172,15 +175,31 @@ mindmap
 
 ---
 
+## Products & programs
+
+Research and engineering matter when they become something a user can open. Across product companies and customer programs I have owned the loop from ambiguous ask → shipped surface → feedback.
+
+| Product / program | Stickers | What it was |
+|-------------------|----------|-------------|
+| **Captain Fresh — geospatial data products** | ![product](https://img.shields.io/badge/product-5D4037?style=flat-square) ![EO](https://img.shields.io/badge/Earth%20observation-1565C0?style=flat-square) ![CV](https://img.shields.io/badge/YOLOv8%20%2B%20SAM-0D47A1?style=flat-square) ![field](https://img.shields.io/badge/fishers%20%26%20farmers-0277BD?style=flat-square) | Satellite + field signals into procurement plans and guidance people in the supply chain could act on |
+| **Nova AI — clinical document intelligence** | ![founding](https://img.shields.io/badge/founding%20AI%20lead-6A1B9A?style=flat-square) ![Doc AI](https://img.shields.io/badge/Document%20AI-7B1FA2?style=flat-square) ![product](https://img.shields.io/badge/health%20product-8E24AA?style=flat-square) ![own models](https://img.shields.io/badge/own%20the%20models-9C27B0?style=flat-square) | Product from messy medical records → timelines and extraction clinicians could trust; continued pre-training + post-training in-house |
+| **Informatica — multi-agent CX & AIOps** | ![product](https://img.shields.io/badge/enterprise%20product-1B5E20?style=flat-square) ![agents](https://img.shields.io/badge/agents%20in%20production-2E7D32?style=flat-square) ![AIOps](https://img.shields.io/badge/AIOps-00695C?style=flat-square) ![self-serve](https://img.shields.io/badge/self--serve%20support-43A047?style=flat-square) | Knowledge-work agents for customer experience and ops — production surface, not a pilot slide |
+| **Nile Global — agentic analytics platform** | ![platform](https://img.shields.io/badge/platform-37474F?style=flat-square) ![NL2SQL](https://img.shields.io/badge/NL--to--SQL-1565C0?style=flat-square) ![evals](https://img.shields.io/badge/eval%20harness-2E7D32?style=flat-square) ![users](https://img.shields.io/badge/simulated%20users-558B2F?style=flat-square) | Agentic BI product layer over network telemetry — harness, memory, and evals as part of the platform |
+| **Mu Sigma — decision programs** | ![programs](https://img.shields.io/badge/client%20programs-7C4A02?style=flat-square) ![decisions](https://img.shields.io/badge/decision%20science-E65100?style=flat-square) ![GTM](https://img.shields.io/badge/proposals%20%26%20GTM-EF6C00?style=flat-square) ![lead](https://img.shields.io/badge/engagement%20lead-FF8F00?style=flat-square) | Enterprise decision programs across energy, manufacturing, CPG, retail — start from the decision the client has to make |
+
+**Product craft:** `user discovery` `ambiguous asks → clear outcomes` `evals as acceptance gates` `own vs rent the model` `field feedback loops` `practice building` `geospatial data products` `document AI` `agentic platforms`
+
+---
+
 ## Background
 
 | Org | Stickers | What I built |
 |-----|----------|--------------|
-| **Nile Global** | ![agents](https://img.shields.io/badge/agents-37474F?style=flat-square) ![evals](https://img.shields.io/badge/evals-2E7D32?style=flat-square) ![NL2SQL](https://img.shields.io/badge/NL2SQL-1565C0?style=flat-square) | Agentic BI / NL-to-SQL over network telemetry — LangGraph, DSPy, evaluation harness, simulated users |
-| **Informatica** | ![production](https://img.shields.io/badge/production-1B5E20?style=flat-square) ![AIOps](https://img.shields.io/badge/AIOps-00695C?style=flat-square) | Production multi-agent customer experience & AIOps for self-serve support |
-| **Nova AI** | ![founding](https://img.shields.io/badge/founding%20AI%20lead-6A1B9A?style=flat-square) ![CPT](https://img.shields.io/badge/continued%20pre--training-7B1FA2?style=flat-square) | Clinical document intelligence; continued pre-training + post-training |
-| **Captain Fresh** | ![EO](https://img.shields.io/badge/Earth%20observation-1565C0?style=flat-square) ![CV](https://img.shields.io/badge/YOLOv8%20%2B%20SAM-0D47A1?style=flat-square) ![field](https://img.shields.io/badge/field%20systems-0277BD?style=flat-square) | Geospatial ML for aquaculture; guidance for fishers & farmers |
-| **Mu Sigma** | ![applied](https://img.shields.io/badge/applied%20ML-7C4A02?style=flat-square) ![decisions](https://img.shields.io/badge/decision%20science-E65100?style=flat-square) | Applied ML lead on enterprise decision systems — start from the decision, not the tool |
+| **Nile Global** | ![agents](https://img.shields.io/badge/agents-37474F?style=flat-square) ![evals](https://img.shields.io/badge/evals-2E7D32?style=flat-square) ![NL2SQL](https://img.shields.io/badge/NL2SQL-1565C0?style=flat-square) ![product](https://img.shields.io/badge/platform-5D4037?style=flat-square) | Agentic BI / NL-to-SQL platform over network telemetry — LangGraph, DSPy, evaluation harness, simulated users |
+| **Informatica** | ![production](https://img.shields.io/badge/production-1B5E20?style=flat-square) ![AIOps](https://img.shields.io/badge/AIOps-00695C?style=flat-square) ![product](https://img.shields.io/badge/product-5D4037?style=flat-square) | Production multi-agent customer experience & AIOps product for self-serve support |
+| **Nova AI** | ![founding](https://img.shields.io/badge/founding%20AI%20lead-6A1B9A?style=flat-square) ![CPT](https://img.shields.io/badge/continued%20pre--training-7B1FA2?style=flat-square) ![product](https://img.shields.io/badge/health%20product-5D4037?style=flat-square) | Clinical document intelligence product; continued pre-training + post-training |
+| **Captain Fresh** | ![EO](https://img.shields.io/badge/Earth%20observation-1565C0?style=flat-square) ![CV](https://img.shields.io/badge/YOLOv8%20%2B%20SAM-0D47A1?style=flat-square) ![product](https://img.shields.io/badge/data%20products-5D4037?style=flat-square) | Geospatial data products for aquaculture — guidance for fishers & farmers |
+| **Mu Sigma** | ![applied](https://img.shields.io/badge/applied%20ML-7C4A02?style=flat-square) ![decisions](https://img.shields.io/badge/decision%20science-E65100?style=flat-square) ![programs](https://img.shields.io/badge/programs-5D4037?style=flat-square) | Applied ML lead on enterprise decision programs — start from the decision, not the tool |
 
 ---
 
@@ -194,6 +213,7 @@ mindmap
 ![multi-agent](https://img.shields.io/badge/multi--agent%20systems-C62828?style=for-the-badge)
 ![cost-to-outcome](https://img.shields.io/badge/cost--to--outcome-E65100?style=for-the-badge)
 ![engineering](https://img.shields.io/badge/AI%20%2F%20ML%20%2F%20DS%20engineering-7C4A02?style=for-the-badge)
+![product](https://img.shields.io/badge/AI%20products%20%26%20programs-5D4037?style=for-the-badge)
 
 ---
 
