@@ -19,6 +19,7 @@ cost-to-outcome AI, two frontiers of intelligence, Columbia MS Data Science, Bay
 [![X](https://img.shields.io/badge/@PraCha98-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/PraCha98)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/prabakaranchandrantheds)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/prabakaranchandran)
+[![](https://komarev.com/ghpvc/?username=prabakaranc98&label=Profile%20views&color=0B3D4A&style=for-the-badge)](https://github.com/prabakaranc98)
 
 <br/>
 
@@ -96,9 +97,9 @@ Knowledge & Evaluation     →  connected-frontiers · pipit-data · broCoDDE ·
 > Applied science, experiments, and research on improving models and capabilities.  
 > **Question:** *what can intelligence do at the limit?*
 
-| Stickers | Project | Statement |
-|----------|---------|-----------|
-| ![post-training](https://img.shields.io/badge/post--training-EE4C2C?style=flat-square) ![agents](https://img.shields.io/badge/agents-37474F?style=flat-square) ![GRPO](https://img.shields.io/badge/GRPO-BF360C?style=flat-square) | [MedAgentBench RL](https://huggingface.co/prabakaranchandran/ex1-medbench-rl-medcalc-grpo-lora-qwen3-0.6b) | Qwen3-0.6B multi-turn agent: **6.5% → 46.7%** success with SFT + GRPO |
+| Stickers | Project | Focus |
+|----------|---------|-------|
+| ![post-training](https://img.shields.io/badge/post--training-EE4C2C?style=flat-square) ![agents](https://img.shields.io/badge/agents-37474F?style=flat-square) ![GRPO](https://img.shields.io/badge/GRPO-BF360C?style=flat-square) | [MedAgentBench RL](https://huggingface.co/prabakaranchandran/ex1-medbench-rl-medcalc-grpo-lora-qwen3-0.6b) | Qwen3-0.6B multi-turn agent post-trained with SFT + GRPO for medical tool use |
 | ![causal](https://img.shields.io/badge/causal%20discovery-6A1B9A?style=flat-square) ![meta-loop](https://img.shields.io/badge/meta--loop-4527A0?style=flat-square) | [systems-discovery (CD²)](https://github.com/prabakaranc98/systems-discovery) | LLM agents infer causal graphs & equations from time series; scored against hidden truth; meta-loop improves from traces |
 | ![continual](https://img.shields.io/badge/continual%20learning-00838F?style=flat-square) ![causality](https://img.shields.io/badge/causality-6A1B9A?style=flat-square) | [causal-continual](https://github.com/prabakaranc98/causal-continual) | Class-incremental learning without stored examples, via causal invariance |
 | ![world models](https://img.shields.io/badge/world%20models-AD1457?style=flat-square) ![RSSM](https://img.shields.io/badge/RSSM-880E4F?style=flat-square) | [worldmodels](https://github.com/prabakaranc98/worldmodels) | RSSM-style / VMC / memory world-model architectures on CarRacing-v3 |
@@ -124,8 +125,8 @@ Knowledge & Evaluation     →  connected-frontiers · pipit-data · broCoDDE ·
 > Real-world systems: outcomes, evals, harnesses, routing, and cost-to-outcome.  
 > **Question:** *how much intelligence is this task worth?*
 
-| Stickers | Project | Statement |
-|----------|---------|-----------|
+| Stickers | Project | Focus |
+|----------|---------|-------|
 | ![KG](https://img.shields.io/badge/knowledge%20graph-1565C0?style=flat-square) ![IR](https://img.shields.io/badge/agentic%20IR-0D47A1?style=flat-square) ![live](https://img.shields.io/badge/LIVE-2E7D32?style=flat-square) | [connected-frontiers](https://github.com/prabakaranc98/connected-frontiers) | Crawl → extract → KG of frontier AI; agents answer from it; testbed asks whether grounding helps · [live](https://pracha.me/connected-frontiers) |
 | ![evals](https://img.shields.io/badge/evals-2E7D32?style=flat-square) ![data-first](https://img.shields.io/badge/data--first-558B2F?style=flat-square) | [pipit-data](https://github.com/prabakaranc98/pipit-data) | Turn a question about a model into a small, budgeted experiment with an evidence claim |
 | ![FDE](https://img.shields.io/badge/FDE-7C4A02?style=flat-square) ![harness](https://img.shields.io/badge/harness-5D4037?style=flat-square) | [project-beaver](https://github.com/prabakaranc98/project-beaver) | Apprenticeship harness for forward-deployed engineering: notes → review → evidence |
@@ -141,12 +142,12 @@ Knowledge & Evaluation     →  connected-frontiers · pipit-data · broCoDDE ·
 
 ## Background
 
-| Org | Stickers | Role statement |
-|-----|----------|----------------|
+| Org | Stickers | What I built |
+|-----|----------|--------------|
 | **Nile Global** | ![agents](https://img.shields.io/badge/agents-37474F?style=flat-square) ![evals](https://img.shields.io/badge/evals-2E7D32?style=flat-square) ![NL2SQL](https://img.shields.io/badge/NL2SQL-1565C0?style=flat-square) | Agentic BI / NL-to-SQL over network telemetry — LangGraph, DSPy, evaluation harness, simulated users |
-| **Informatica** | ![production](https://img.shields.io/badge/production-1B5E20?style=flat-square) ![AIOps](https://img.shields.io/badge/AIOps-00695C?style=flat-square) | Production multi-agent CX & AIOps — **~60% of P2/P3 cases self-served** |
+| **Informatica** | ![production](https://img.shields.io/badge/production-1B5E20?style=flat-square) ![AIOps](https://img.shields.io/badge/AIOps-00695C?style=flat-square) | Production multi-agent customer experience & AIOps for self-serve support |
 | **Nova AI** | ![founding](https://img.shields.io/badge/founding%20AI%20lead-6A1B9A?style=flat-square) ![CPT](https://img.shields.io/badge/continued%20pre--training-7B1FA2?style=flat-square) | Clinical document intelligence; continued pre-training + post-training |
-| **Captain Fresh** | ![EO](https://img.shields.io/badge/Earth%20observation-1565C0?style=flat-square) ![CV](https://img.shields.io/badge/YOLOv8%20%2B%20SAM-0D47A1?style=flat-square) ![F1](https://img.shields.io/badge/F1%200.92-2E7D32?style=flat-square) | Geospatial ML for aquaculture; guidance for fishers & farmers |
+| **Captain Fresh** | ![EO](https://img.shields.io/badge/Earth%20observation-1565C0?style=flat-square) ![CV](https://img.shields.io/badge/YOLOv8%20%2B%20SAM-0D47A1?style=flat-square) ![field](https://img.shields.io/badge/field%20systems-0277BD?style=flat-square) | Geospatial ML for aquaculture; guidance for fishers & farmers |
 | **Mu Sigma** | ![FDE](https://img.shields.io/badge/forward--deployed-7C4A02?style=flat-square) ![decisions](https://img.shields.io/badge/decision%20science-E65100?style=flat-square) | Forward-deployed ML lead on enterprise decision systems |
 
 ---
@@ -168,13 +169,14 @@ Knowledge & Evaluation     →  connected-frontiers · pipit-data · broCoDDE ·
 
 <div align="center">
 
+[![](https://komarev.com/ghpvc/?username=prabakaranc98&label=Profile%20views&color=0B3D4A&style=for-the-badge)](https://github.com/prabakaranc98)
+
+<br/>
+
 [![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app?user=prabakaranc98&theme=react&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
 
-![Prabakaran's GitHub stats](https://github-readme-stats.vercel.app/api?username=prabakaranc98&show_icons=true&theme=react&hide_border=true&count_private=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=prabakaranc98&layout=compact&theme=react&hide_border=true&langs_count=8)
-
-[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=prabakaranc98&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=8)](https://github.com/ryo-ma/github-profile-trophy)
+<img src="https://github-readme-stats-one-bice.vercel.app/api?username=prabakaranc98&show_icons=true&theme=react&hide_border=true&count_private=true&include_all_commits=true" alt="Prabakaran's GitHub stats" height="165" />
+<img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=prabakaranc98&layout=compact&theme=react&hide_border=true&langs_count=8" alt="Top Langs" height="165" />
 
 </div>
 
@@ -182,6 +184,6 @@ Knowledge & Evaluation     →  connected-frontiers · pipit-data · broCoDDE ·
 
 <div align="center">
 
-🌐 [pracha.me](https://pracha.me) · 📓 [daily.pracha.me](https://prabakaranc98.github.io/daily.github.io) · 🤗 [Hugging Face](https://huggingface.co/prabakaranchandran) · 💼 [LinkedIn](https://linkedin.com/in/prabakaranchandrantheds) · 𝕏 [@PraCha98](https://x.com/PraCha98)
+🌐 [pracha.me](https://pracha.me) · 🤗 [Hugging Face](https://huggingface.co/prabakaranchandran) · 💼 [LinkedIn](https://linkedin.com/in/prabakaranchandrantheds) · 𝕏 [@PraCha98](https://x.com/PraCha98)
 
 </div>
