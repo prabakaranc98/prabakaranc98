@@ -1,18 +1,20 @@
 <!--
-Prabakaran Chandran (PraCha) — Research Engineer · Applied Scientist (AI, ML, Data Science) · AI Systems Engineer
-Keywords: research engineer, applied scientist, AI engineer, ML engineer, data scientist,
-AI evaluation harness, post-training GRPO SFT DPO, causal discovery, agentic systems,
-foundation model engineering, cost-to-outcome AI, two frontiers of intelligence,
-Columbia MS Data Science, Bay Area AI jobs, production ML systems
+Prabakaran Chandran (PraCha)
+Research Engineer · Applied Scientist (AI / ML / Data Science) · Engineer (AI / ML / Data Science)
+
+SEO keywords: research engineer, applied scientist, AI engineer, ML engineer, data scientist,
+data science engineer, AI ML data science, evaluation harness, post-training, GRPO, SFT, DPO,
+causal discovery, agentic systems, foundation model engineering, cost-to-outcome,
+two frontiers of intelligence, Columbia MS Data Science, Bay Area AI jobs
 -->
 
 <div align="center">
 
 # Prabakaran Chandran · PraCha
 
-**Research Engineer** · **Applied Scientist (AI · ML · Data Science)** · **AI Systems Engineer**
+**Research Engineer** · **Applied Scientist (AI · ML · Data Science)** · **Engineer (AI · ML · Data Science)**
 
-*~8 years taking models and agents from research to production · Columbia MS Data Science (Dec 2026) · New York → Bay Area*
+*~8 years · models & agents from research → production · Columbia MS Data Science (Dec 2026) · New York → Bay Area*
 
 <br/>
 
@@ -25,11 +27,10 @@ Columbia MS Data Science, Bay Area AI jobs, production ML systems
 <br/>
 
 ![Research Engineer](https://img.shields.io/badge/🧠-Research%20Engineer-1B4332?style=flat-square)
-![Applied Scientist](https://img.shields.io/badge/🔬-Applied%20Scientist%20(AI%20·%20ML%20·%20Data%20Science)-0B3D4A?style=flat-square)
-![AI Systems Engineer](https://img.shields.io/badge/⚙️-AI%20Systems%20Engineer-7C4A02?style=flat-square)
-![ML Engineer](https://img.shields.io/badge/ML%20Engineer-1565C0?style=flat-square)
+![Applied Scientist](https://img.shields.io/badge/🔬-Applied%20Scientist%20(AI%20%2F%20ML%20%2F%20Data%20Science)-0B3D4A?style=flat-square)
+![Engineer](https://img.shields.io/badge/⚙️-Engineer%20(AI%20%2F%20ML%20%2F%20Data%20Science)-7C4A02?style=flat-square)
 ![Columbia MS DS](https://img.shields.io/badge/🎓-Columbia%20MS%20DS%20·%20Dec%202026-B9D9EB?style=flat-square&labelColor=274C77)
-![Open to work](https://img.shields.io/badge/🟢-Open%20to%20RE%20·%20AS%20·%20AI%20%2F%20ML%20Engineer-1B7F5A?style=flat-square)
+![Open to work](https://img.shields.io/badge/🟢-Open%20to%20RE%20·%20AS%20·%20Engineer%20(AI%20%2F%20ML%20%2F%20DS)-1B7F5A?style=flat-square)
 ![Bay Area](https://img.shields.io/badge/📍-Bay%20Area%20bound-5C6BC0?style=flat-square)
 ![Public experiments](https://img.shields.io/badge/🧪-Public%20experiments%20%3E%20demos-6D4C41?style=flat-square)
 
@@ -37,13 +38,15 @@ Columbia MS Data Science, Bay Area AI jobs, production ML systems
 
 ---
 
-**Pitch.** I work where research, engineering, and real-world deployment meet.
+**Pitch.** I work where research, science, and engineering meet — across **AI, ML, and data science**.
 
-On one side I **build the intelligence frontier** — post-training, discovery loops, world models, and evals that show whether capability actually moved. On the other I **build with that intelligence** — harnesses, agents, and decision systems that deliver a reliable outcome at the right cost.
+- **Research Engineer** — raise what models can do: post-training, discovery, world models, capability evals.
+- **Applied Scientist (AI / ML / Data Science)** — turn questions into measured experiments and honest results.
+- **Engineer (AI / ML / Data Science)** — ship harnesses, agents, and decision systems that hit a real outcome at the right cost.
 
-Same loop both ways: define a measurable target, run, read the traces, improve. Public experiments over demos; results (including failures) stay public.
+Same loop both ways: define a measurable target, run, read the traces, improve. Public experiments over demos.
 
-**Open to** Research Engineer, Applied Scientist (AI / ML / Data Science), and AI / ML Engineer roles — Bay Area first.
+**Open to** Research Engineer, Applied Scientist (AI / ML / Data Science), and Engineer (AI / ML / Data Science) roles — Bay Area first.
 
 ---
 
@@ -95,10 +98,10 @@ Knowledge & Evaluation     →  connected-frontiers · pipit-data · broCoDDE ·
 ## Building the intelligence frontier
 
 ![Frontier 1](https://img.shields.io/badge/Frontier%201-Building%20intelligence-0B3D4A?style=for-the-badge)
-![Research](https://img.shields.io/badge/Craft-Research%20engineering-1B4332?style=flat-square)
+![Research](https://img.shields.io/badge/Craft-Research%20engineering%20%2B%20applied%20science-1B4332?style=flat-square)
 ![Ceiling](https://img.shields.io/badge/Moves-Capability%20↑-1565C0?style=flat-square)
 
-> Applied science in **AI, ML, and data science** — experiments that raise model capability.  
+> Applied science in **AI / ML / data science** — experiments that raise model capability.  
 > **Question:** *what can intelligence do at the limit?*
 
 | Stickers | Project | Focus |
@@ -116,31 +119,31 @@ Knowledge & Evaluation     →  connected-frontiers · pipit-data · broCoDDE ·
 | ![control](https://img.shields.io/badge/control%20×%20ML-00695C?style=flat-square) ![MPC](https://img.shields.io/badge/MPC%20·%20RL-004D40?style=flat-square) | [control-ml](https://github.com/prabakaranc98/control-ml) | RL, MPC, and system identification at the control–ML boundary |
 | ![memory](https://img.shields.io/badge/memory-455A64?style=flat-square) ![context](https://img.shields.io/badge/context-546E7A?style=flat-square) | [agent-memory-context-continual-learning](https://github.com/prabakaranc98/agent-memory-context-continual-learning) | Agentic memory, context, and continual-learning experiments |
 
-**Frontier 1 capabilities:** `research engineer` `applied scientist` `post-training` `SFT` `GRPO` `DPO` `causal discovery` `world models` `multi-agent RL` `foundation-model engineering` `mechanistic interpretability`
+**Frontier 1 capabilities:** `research engineer` `applied scientist` `AI` `ML` `data science` `post-training` `SFT` `GRPO` `DPO` `causal discovery` `world models` `multi-agent RL` `foundation-model engineering`
 
 ---
 
 ## Building with the intelligence frontier
 
 ![Frontier 2](https://img.shields.io/badge/Frontier%202-Building%20with%20intelligence-7C4A02?style=for-the-badge)
-![Systems](https://img.shields.io/badge/Craft-AI%20systems%20engineering-BF360C?style=flat-square)
+![Engineer](https://img.shields.io/badge/Craft-Engineer%20(AI%20%2F%20ML%20%2F%20Data%20Science)-BF360C?style=flat-square)
 ![Cost](https://img.shields.io/badge/Moves-Cost%20of%20reliable%20outcome%20↓-E65100?style=flat-square)
 
-> Real-world AI / ML systems: outcomes, evals, harnesses, routing, and cost-to-outcome.  
+> Real-world **AI / ML / data science** systems: outcomes, evals, harnesses, routing, cost-to-outcome.  
 > **Question:** *how much intelligence is this task worth?*
 
 | Stickers | Project | Focus |
 |----------|---------|-------|
 | ![KG](https://img.shields.io/badge/knowledge%20graph-1565C0?style=flat-square) ![IR](https://img.shields.io/badge/agentic%20IR-0D47A1?style=flat-square) ![live](https://img.shields.io/badge/LIVE-2E7D32?style=flat-square) | [connected-frontiers](https://github.com/prabakaranc98/connected-frontiers) | Crawl → extract → KG of frontier AI; agents answer from it; testbed asks whether grounding helps · [live](https://pracha.me/connected-frontiers) |
 | ![evals](https://img.shields.io/badge/evals-2E7D32?style=flat-square) ![data-first](https://img.shields.io/badge/data--first-558B2F?style=flat-square) | [pipit-data](https://github.com/prabakaranc98/pipit-data) | Turn a question about a model into a small, budgeted experiment with an evidence claim |
-| ![systems](https://img.shields.io/badge/AI%20systems-7C4A02?style=flat-square) ![harness](https://img.shields.io/badge/harness-5D4037?style=flat-square) | [project-beaver](https://github.com/prabakaranc98/project-beaver) | Apprenticeship harness for applied AI engineering: notes → review → evidence |
+| ![engineer](https://img.shields.io/badge/engineer-7C4A02?style=flat-square) ![harness](https://img.shields.io/badge/harness-5D4037?style=flat-square) | [project-beaver](https://github.com/prabakaranc98/project-beaver) | Apprenticeship harness for AI / ML engineering craft: notes → review → evidence |
 | ![open data](https://img.shields.io/badge/open%20data-0277BD?style=flat-square) ![geo](https://img.shields.io/badge/geospatial-01579B?style=flat-square) ![live](https://img.shields.io/badge/LIVE-2E7D32?style=flat-square) | [way2bay](https://github.com/prabakaranc98/way2bay) | Bay Area field guide from open data: pipeline, frozen evals, agent tools, geography Lab |
 | ![knowledge](https://img.shields.io/badge/knowledge%20engine-6A1B9A?style=flat-square) ![Feynman](https://img.shields.io/badge/Feynman-4A148C?style=flat-square) | [broCoDDE](https://github.com/prabakaranc98/broCoDDE) | Personal knowledge engine: Feynman-style sessions + structured synthesis |
 | ![decisions](https://img.shields.io/badge/decision%20systems-E65100?style=flat-square) ![routing](https://img.shields.io/badge/right--size%20intel-EF6C00?style=flat-square) | [decision-engineering](https://github.com/prabakaranc98/decision-engineering) | Engineer the decision itself — match method to stakes, not the biggest model |
 | ![craft](https://img.shields.io/badge/research%20craft-455A64?style=flat-square) ![honest](https://img.shields.io/badge/honest%20evals-546E7A?style=flat-square) | [how-to-do-ai-research-2026](https://github.com/prabakaranc98/how-to-do-ai-research-2026) | Public research-craft lab: how to run honest experiments |
 | ![loops](https://img.shields.io/badge/behavioural%20loops-00838F?style=flat-square) ![builds](https://img.shields.io/badge/curriculum-006064?style=flat-square) | [nthExperiment](https://github.com/prabakaranc98/nthExperiment) | Self-directed experimentation platform (curriculum + builds) |
 
-**Frontier 2 capabilities:** `AI systems engineer` `ML engineer` `evaluation harnesses` `simulated users` `agent systems in production` `NL2SQL` `agentic BI` `cost-to-outcome routing` `decision science` `geospatial ML`
+**Frontier 2 capabilities:** `engineer` `AI` `ML` `data science` `evaluation harnesses` `simulated users` `agent systems in production` `NL2SQL` `agentic BI` `cost-to-outcome routing` `decision science` `geospatial ML`
 
 ---
 
@@ -165,7 +168,7 @@ Knowledge & Evaluation     →  connected-frontiers · pipit-data · broCoDDE ·
 ![interpretability](https://img.shields.io/badge/mechanistic%20interpretability-5D4037?style=for-the-badge)
 ![multi-agent](https://img.shields.io/badge/multi--agent%20systems-C62828?style=for-the-badge)
 ![cost-to-outcome](https://img.shields.io/badge/cost--to--outcome-E65100?style=for-the-badge)
-![AI systems](https://img.shields.io/badge/AI%20systems%20engineering-7C4A02?style=for-the-badge)
+![engineering](https://img.shields.io/badge/AI%20%2F%20ML%20%2F%20DS%20engineering-7C4A02?style=for-the-badge)
 
 ---
 
