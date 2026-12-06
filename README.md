@@ -81,16 +81,35 @@ Same loop both ways: define a measurable target, run, read the traces, improve. 
 | **Science** | ![Causal](https://img.shields.io/badge/Causal%20Inference-6A1B9A?style=flat-square) ![Dynamics](https://img.shields.io/badge/Dynamical%20Systems-4527A0?style=flat-square) ![Geospatial](https://img.shields.io/badge/Remote%20Sensing-1565C0?style=flat-square) ![NLP](https://img.shields.io/badge/NLP-0277BD?style=flat-square) |
 | **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) |
 
-### Capability map
+### Where I keep returning
 
-```
-Post-training & Agents     →  GRPO / SFT / DPO · harnesses · multi-agent
-World Models & Generative  →  worldmodels · JEPA / RSSM · alchemy
-Causal Inference & CRL     →  systems-discovery · causality360 · causal-continual
-Interpretability           →  kahnemanlab · probes on agent traces
-Continual & Memory         →  agent-memory-context-continual-learning · causal-continual
-Control & Systems          →  control-ml · 67systems
-Knowledge & Evaluation     →  connected-frontiers · pipit-data · broCoDDE · way2bay
+Not a repo index — the *problem spaces* I come back to, and the craft I bring into each.
+
+| Space | Craft I bring | Signature move |
+|-------|---------------|----------------|
+| ![Post-training & agents](https://img.shields.io/badge/Post--training%20%26%20agents-EE4C2C?style=for-the-badge) | ![SFT](https://img.shields.io/badge/SFT-BF360C?style=flat-square) ![GRPO](https://img.shields.io/badge/GRPO-E64A19?style=flat-square) ![DPO](https://img.shields.io/badge/DPO-FF7043?style=flat-square) ![harnesses](https://img.shields.io/badge/harnesses-37474F?style=flat-square) ![multi-agent](https://img.shields.io/badge/multi--agent-455A64?style=flat-square) | Turn a weak policy into a measured multi-turn agent |
+| ![World models](https://img.shields.io/badge/World%20models%20%26%20generative-AD1457?style=for-the-badge) | ![RSSM](https://img.shields.io/badge/RSSM-880E4F?style=flat-square) ![JEPA](https://img.shields.io/badge/JEPA-C2185B?style=flat-square) ![memory](https://img.shields.io/badge/memory-F06292?style=flat-square) ![distill](https://img.shields.io/badge/model%20surgery-F8BBD0?style=flat-square&logoColor=black) | Learn a compact world, then specialize it |
+| ![Causal](https://img.shields.io/badge/Causal%20inference%20%26%20CRL-6A1B9A?style=for-the-badge) | ![SCMs](https://img.shields.io/badge/SCMs-4A148C?style=flat-square) ![do-calculus](https://img.shields.io/badge/do--calculus-7B1FA2?style=flat-square) ![discovery](https://img.shields.io/badge/discovery%20loops-9C27B0?style=flat-square) ![invariance](https://img.shields.io/badge/causal%20invariance-AB47BC?style=flat-square) | Recover structure — score against hidden truth |
+| ![Interpretability](https://img.shields.io/badge/Interpretability-5D4037?style=for-the-badge) | ![probes](https://img.shields.io/badge/probes-4E342E?style=flat-square) ![traces](https://img.shields.io/badge/agent%20traces-6D4C41?style=flat-square) ![belief](https://img.shields.io/badge/belief%20revision-795548?style=flat-square) ![cog-sci](https://img.shields.io/badge/cog--sci-8D6E63?style=flat-square) | Ask what the agent actually believes |
+| ![Continual](https://img.shields.io/badge/Continual%20%26%20memory-00838F?style=for-the-badge) | ![context](https://img.shields.io/badge/context-006064?style=flat-square) ![memory](https://img.shields.io/badge/agent%20memory-00838F?style=flat-square) ![forgetting](https://img.shields.io/badge/anti--forgetting-00ACC1?style=flat-square) ![incremental](https://img.shields.io/badge/class--incremental-26C6DA?style=flat-square) | Keep learning without erasing what mattered |
+| ![Control](https://img.shields.io/badge/Control%20%26%20systems-00695C?style=for-the-badge) | ![RL](https://img.shields.io/badge/RL-004D40?style=flat-square) ![MPC](https://img.shields.io/badge/MPC-00796B?style=flat-square) ![sys-id](https://img.shields.io/badge/system%20ID-00897B?style=flat-square) ![dynamics](https://img.shields.io/badge/dynamics-26A69A?style=flat-square) | Treat the world as a system you can steer |
+| ![Knowledge](https://img.shields.io/badge/Knowledge%20%26%20evaluation-1565C0?style=for-the-badge) | ![KGs](https://img.shields.io/badge/knowledge%20graphs-0D47A1?style=flat-square) ![evals](https://img.shields.io/badge/outcome%20evals-1976D2?style=flat-square) ![grounding](https://img.shields.io/badge/grounding-1E88E5?style=flat-square) ![cost](https://img.shields.io/badge/cost%2Ftask-42A5F5?style=flat-square) | Measure whether intelligence earned its keep |
+
+```mermaid
+mindmap
+  root((PraCha · craft))
+    Post-training
+      SFT · GRPO · DPO
+      Agent harnesses
+    World models
+      RSSM · JEPA
+      Compact specialists
+    Causal science
+      Discovery loops
+      Invariance
+    Systems in the wild
+      Evals · traces
+      Cost-to-outcome
 ```
 
 ---
