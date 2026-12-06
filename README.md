@@ -1,75 +1,187 @@
-# Prabakaran Chandran · Pracha
+<!--
+Prabakaran Chandran (PraCha) — Research Engineer · Applied Scientist · Forward-Deployed Builder
+Keywords: research engineer, applied scientist, forward deployed engineer, AI evaluation harness,
+post-training GRPO SFT DPO, causal discovery, agentic systems, foundation model engineering,
+cost-to-outcome AI, two frontiers of intelligence, Columbia MS Data Science, Bay Area AI jobs
+-->
 
-[![Website](https://img.shields.io/badge/🌐-pracha.me-informational?style=flat-square)](https://pracha.me)
-[![X](https://img.shields.io/badge/X-@PraCha98-black?style=flat-square&logo=x)](https://x.com/PraCha98)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-in/prabakaranchandrantheds-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/prabakaranchandrantheds)
-[![Hugging Face](https://img.shields.io/badge/🤗-prabakaranchandran-yellow?style=flat-square)](https://huggingface.co/prabakaranchandran)
+<div align="center">
 
----
+# Prabakaran Chandran · PraCha
 
-**Research engineer** — ~8 years taking models and agents from research to production. Columbia MS Data Science (Dec 2026).
+**Research Engineer** · **Applied Scientist** · **Forward-Deployed Builder**
 
-I work across AI, ML, and data science. Currently curious about post-training (SFT, GRPO, DPO), evaluation harnesses, world models, causal inference, mechanistic interpretability, and multi-agent systems. Public experiments over demos. Results (including failures) stay public.
+*~8 years taking models and agents from research to production · Columbia MS Data Science (Dec 2026) · New York → Bay Area*
 
-Open to research engineering and applied scientist roles.
+<br/>
 
----
+[![pracha.me](https://img.shields.io/badge/Website-pracha.me-0B3D4A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pracha.me)
+[![X](https://img.shields.io/badge/@PraCha98-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/PraCha98)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/prabakaranchandrantheds)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/prabakaranchandran)
 
-## Selected Work
+<br/>
 
-| Project | Signal |
-|---------|--------|
-| [MedAgentBench RL](https://github.com/prabakaranc98) | Qwen3-0.6B multi-turn agent: 6.5% → 46.7% success (SFT + GRPO) |
-| [worldmodels](https://github.com/prabakaranc98/worldmodels) | World model architectures (RSSM-style, VMC, memory) |
-| [causal-continual](https://github.com/prabakaranc98/causal-continual) | Causal structure vs. catastrophic forgetting |
-| [multiagentRL](https://github.com/prabakaranc98/multiagentRL) | Zero-shot coordination (Internal Other-Play + GRPO) |
-| [kahnemanlab](https://github.com/prabakaranc98/kahnemanlab) | Cognitive-science grounded agent benchmarks |
-| [causality360](https://github.com/prabakaranc98/causality360) | End-to-end causal inference (SCMs, do-calculus) |
-| [alchemy](https://github.com/prabakaranc98/alchemy) | Assembling specialized sub-100M models from larger ones |
-| [broCoDDE](https://github.com/prabakaranc98/broCoDDE) | Personal knowledge engine (Feynman + structured synthesis) |
-| [how-to-do-ai-research-2026](https://github.com/prabakaranc98/how-to-do-ai-research-2026) | Public research craft lab |
-| [connected-frontiers](https://github.com/prabakaranc98/connected-frontiers) | End-to-end crawling, extraction, KG construction, agentic IR |
-| [project-beaver](https://github.com/prabakaranc98/project-beaver) | Harness for effective learning and craftsmanship (FDE-focused) |
-| [pipit-data](https://github.com/prabakaranc98/pipit-data) | Data-first project on measuring and improving AI systems |
-| [agent-memory-context-continual-learning](https://github.com/prabakaranc98/agent-memory-context-continual-learning) | Agentic memory, context, and continual learning experiments |
-| [control-ml](https://github.com/prabakaranc98/control-ml) | Control systems × ML (RL, MPC, system identification) |
-| [FME-Labs](https://github.com/prabakaranc98/FME-Labs) | Labs and experiments on foundation model engineering |
-| [nthExperiment](https://github.com/prabakaranc98/nthExperiment) | Personal behavioural experimentation platform |
-| [67systems](https://github.com/prabakaranc98/67systems) | Deep learning on linear / non-linear / chaotic dynamical systems |
-| [decision-engineering](https://github.com/prabakaranc98/decision-engineering) | Decision engineering experiments and notes |
+![Research Engineer](https://img.shields.io/badge/🧠-Research%20Engineer-1B4332?style=flat-square)
+![Applied Scientist](https://img.shields.io/badge/🔬-Applied%20Scientist-0B3D4A?style=flat-square)
+![Forward Deployed](https://img.shields.io/badge/🛠️-Forward%20Deployed-7C4A02?style=flat-square)
+![Columbia MS DS](https://img.shields.io/badge/🎓-Columbia%20MS%20DS%20·%20Dec%202026-B9D9EB?style=flat-square&labelColor=274C77)
+![Open to work](https://img.shields.io/badge/🟢-Open%20to%20RE%20·%20AS%20·%20FDE-1B7F5A?style=flat-square)
+![Bay Area](https://img.shields.io/badge/📍-Bay%20Area%20bound-5C6BC0?style=flat-square)
+![Public experiments](https://img.shields.io/badge/🧪-Public%20experiments%20%3E%20demos-6D4C41?style=flat-square)
+
+</div>
 
 ---
 
-## Territory
+I build across **both frontiers of intelligence**: raising what models can do, and turning that capability into reliable real-world outcomes at the right cost.
+
+Same loop both ways — define a measurable target, run, read the traces, improve. Results (including failures) stay public.
+
+**Open to** research engineering, applied scientist, and forward-deployed / applied AI roles.
+
+---
+
+## Skill stack
+
+<div align="center">
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,anaconda,docker,linux,git,github,vscode,postgres,nextjs,ts,react,fastapi,aws&perline=8" alt="Skill icons: Python, PyTorch, TensorFlow, scikit-learn, Anaconda, Docker, Linux, Git, GitHub, VS Code, PostgreSQL, Next.js, TypeScript, React, FastAPI, AWS" />
+</a>
+
+<br/><br/>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+</div>
+
+<br/>
+
+| Layer | Stickers |
+|-------|----------|
+| **Training & models** | ![TRL](https://img.shields.io/badge/TRL-SFT%20·%20GRPO%20·%20DPO-EE4C2C?style=flat-square) ![LoRA](https://img.shields.io/badge/LoRA%20%2F%20PEFT-7B1FA2?style=flat-square) ![vLLM](https://img.shields.io/badge/vLLM-Inference-455A64?style=flat-square) ![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black) |
+| **Agents** | ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square) ![DSPy](https://img.shields.io/badge/DSPy-0D47A1?style=flat-square) ![Harnesses](https://img.shields.io/badge/Custom%20Harnesses-37474F?style=flat-square) ![Routers](https://img.shields.io/badge/Tool%20Routers-546E7A?style=flat-square) |
+| **Evaluation** | ![Evals](https://img.shields.io/badge/Outcome%20Evals-2E7D32?style=flat-square) ![Sim users](https://img.shields.io/badge/Simulated%20Users-558B2F?style=flat-square) ![Traces](https://img.shields.io/badge/Trace%20Analysis-827717?style=flat-square) ![Cost](https://img.shields.io/badge/Cost%2FTask-F9A825?style=flat-square&logoColor=black) |
+| **Science** | ![Causal](https://img.shields.io/badge/Causal%20Inference-6A1B9A?style=flat-square) ![Dynamics](https://img.shields.io/badge/Dynamical%20Systems-4527A0?style=flat-square) ![Geospatial](https://img.shields.io/badge/Remote%20Sensing-1565C0?style=flat-square) ![NLP](https://img.shields.io/badge/NLP-0277BD?style=flat-square) |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) |
+
+### Capability map
 
 ```
-Post-training & Agents         →  GRPO / SFT / DPO · evaluation harnesses · multi-agent
-World Models & Generative      →  worldmodels · JEPA / RSSM · alchemy
-Causal Inference & CRL         →  causality360 · causal-continual
-Interpretability               →  kahnemanlab · probes on agent traces
-Continual & Memory             →  agent-memory-context-continual-learning · causal-continual
-Control & Systems              →  control-ml · 67systems
-Knowledge & Evaluation         →  broCoDDE · connected-frontiers · pipit-data
+Post-training & Agents     →  GRPO / SFT / DPO · harnesses · multi-agent
+World Models & Generative  →  worldmodels · JEPA / RSSM · alchemy
+Causal Inference & CRL     →  systems-discovery · causality360 · causal-continual
+Interpretability           →  kahnemanlab · probes on agent traces
+Continual & Memory         →  agent-memory-context-continual-learning · causal-continual
+Control & Systems          →  control-ml · 67systems
+Knowledge & Evaluation     →  connected-frontiers · pipit-data · broCoDDE · way2bay
 ```
+
+---
+
+## Building the intelligence frontier
+
+![Frontier 1](https://img.shields.io/badge/Frontier%201-Building%20intelligence-0B3D4A?style=for-the-badge)
+![Research](https://img.shields.io/badge/Craft-Research%20engineering-1B4332?style=flat-square)
+![Ceiling](https://img.shields.io/badge/Moves-Capability%20↑-1565C0?style=flat-square)
+
+> Applied science, experiments, and research on improving models and capabilities.  
+> **Question:** *what can intelligence do at the limit?*
+
+| Stickers | Project | Statement |
+|----------|---------|-----------|
+| ![post-training](https://img.shields.io/badge/post--training-EE4C2C?style=flat-square) ![agents](https://img.shields.io/badge/agents-37474F?style=flat-square) ![GRPO](https://img.shields.io/badge/GRPO-BF360C?style=flat-square) | [MedAgentBench RL](https://huggingface.co/prabakaranchandran/ex1-medbench-rl-medcalc-grpo-lora-qwen3-0.6b) | Qwen3-0.6B multi-turn agent: **6.5% → 46.7%** success with SFT + GRPO |
+| ![causal](https://img.shields.io/badge/causal%20discovery-6A1B9A?style=flat-square) ![meta-loop](https://img.shields.io/badge/meta--loop-4527A0?style=flat-square) | [systems-discovery (CD²)](https://github.com/prabakaranc98/systems-discovery) | LLM agents infer causal graphs & equations from time series; scored against hidden truth; meta-loop improves from traces |
+| ![continual](https://img.shields.io/badge/continual%20learning-00838F?style=flat-square) ![causality](https://img.shields.io/badge/causality-6A1B9A?style=flat-square) | [causal-continual](https://github.com/prabakaranc98/causal-continual) | Class-incremental learning without stored examples, via causal invariance |
+| ![world models](https://img.shields.io/badge/world%20models-AD1457?style=flat-square) ![RSSM](https://img.shields.io/badge/RSSM-880E4F?style=flat-square) | [worldmodels](https://github.com/prabakaranc98/worldmodels) | RSSM-style / VMC / memory world-model architectures on CarRacing-v3 |
+| ![MARL](https://img.shields.io/badge/multi--agent%20RL-C62828?style=flat-square) ![IOP](https://img.shields.io/badge/Other--Play-B71C1C?style=flat-square) | [multiagentRL](https://github.com/prabakaranc98/multiagentRL) | Zero-shot coordination with Internal Other-Play + GRPO |
+| ![interp](https://img.shields.io/badge/interpretability-5D4037?style=flat-square) ![cogsci](https://img.shields.io/badge/cog--sci-4E342E?style=flat-square) | [kahnemanlab](https://github.com/prabakaranc98/kahnemanlab) | Cognitive-science grounded benchmarks for agent memory, belief revision, causal behavior |
+| ![SCM](https://img.shields.io/badge/SCMs-6A1B9A?style=flat-square) ![do-calculus](https://img.shields.io/badge/do--calculus-7B1FA2?style=flat-square) | [causality360](https://github.com/prabakaranc98/causality360) | End-to-end causal inference: SCMs, do-calculus, identification |
+| ![model surgery](https://img.shields.io/badge/model%20surgery-F57F17?style=flat-square) ![sub-100M](https://img.shields.io/badge/sub--100M-F9A825?style=flat-square) | [alchemy](https://github.com/prabakaranc98/alchemy) | Assembling specialized sub-100M models from larger ones |
+| ![dynamics](https://img.shields.io/badge/dynamical%20systems-283593?style=flat-square) ![chaos](https://img.shields.io/badge/chaos-1A237E?style=flat-square) | [67systems](https://github.com/prabakaranc98/67systems) | Deep learning on linear, nonlinear, and chaotic dynamical systems |
+| ![FME](https://img.shields.io/badge/FME-0D47A1?style=flat-square) ![evals](https://img.shields.io/badge/capability%20evals-1565C0?style=flat-square) | [FME-Labs](https://github.com/prabakaranc98/FME-Labs) | Labs on foundation-model engineering: train, diagnose, evaluate |
+| ![control](https://img.shields.io/badge/control%20×%20ML-00695C?style=flat-square) ![MPC](https://img.shields.io/badge/MPC%20·%20RL-004D40?style=flat-square) | [control-ml](https://github.com/prabakaranc98/control-ml) | RL, MPC, and system identification at the control–ML boundary |
+| ![memory](https://img.shields.io/badge/memory-455A64?style=flat-square) ![context](https://img.shields.io/badge/context-546E7A?style=flat-square) | [agent-memory-context-continual-learning](https://github.com/prabakaranc98/agent-memory-context-continual-learning) | Agentic memory, context, and continual-learning experiments |
+
+**Frontier 1 capabilities:** `post-training` `SFT` `GRPO` `DPO` `causal discovery` `dynamical discovery` `world models` `multi-agent RL` `foundation-model engineering` `mechanistic interpretability`
+
+---
+
+## Building with the intelligence frontier
+
+![Frontier 2](https://img.shields.io/badge/Frontier%202-Building%20with%20intelligence-7C4A02?style=for-the-badge)
+![FDE](https://img.shields.io/badge/Craft-Forward--deployed%20engineering-BF360C?style=flat-square)
+![Cost](https://img.shields.io/badge/Moves-Cost%20of%20reliable%20outcome%20↓-E65100?style=flat-square)
+
+> Real-world systems: outcomes, evals, harnesses, routing, and cost-to-outcome.  
+> **Question:** *how much intelligence is this task worth?*
+
+| Stickers | Project | Statement |
+|----------|---------|-----------|
+| ![KG](https://img.shields.io/badge/knowledge%20graph-1565C0?style=flat-square) ![IR](https://img.shields.io/badge/agentic%20IR-0D47A1?style=flat-square) ![live](https://img.shields.io/badge/LIVE-2E7D32?style=flat-square) | [connected-frontiers](https://github.com/prabakaranc98/connected-frontiers) | Crawl → extract → KG of frontier AI; agents answer from it; testbed asks whether grounding helps · [live](https://pracha.me/connected-frontiers) |
+| ![evals](https://img.shields.io/badge/evals-2E7D32?style=flat-square) ![data-first](https://img.shields.io/badge/data--first-558B2F?style=flat-square) | [pipit-data](https://github.com/prabakaranc98/pipit-data) | Turn a question about a model into a small, budgeted experiment with an evidence claim |
+| ![FDE](https://img.shields.io/badge/FDE-7C4A02?style=flat-square) ![harness](https://img.shields.io/badge/harness-5D4037?style=flat-square) | [project-beaver](https://github.com/prabakaranc98/project-beaver) | Apprenticeship harness for forward-deployed engineering: notes → review → evidence |
+| ![open data](https://img.shields.io/badge/open%20data-0277BD?style=flat-square) ![geo](https://img.shields.io/badge/geospatial-01579B?style=flat-square) ![live](https://img.shields.io/badge/LIVE-2E7D32?style=flat-square) | [way2bay](https://github.com/prabakaranc98/way2bay) | Bay Area field guide from open data: pipeline, frozen evals, agent tools, geography Lab |
+| ![knowledge](https://img.shields.io/badge/knowledge%20engine-6A1B9A?style=flat-square) ![Feynman](https://img.shields.io/badge/Feynman-4A148C?style=flat-square) | [broCoDDE](https://github.com/prabakaranc98/broCoDDE) | Personal knowledge engine: Feynman-style sessions + structured synthesis |
+| ![decisions](https://img.shields.io/badge/decision%20systems-E65100?style=flat-square) ![routing](https://img.shields.io/badge/right--size%20intel-EF6C00?style=flat-square) | [decision-engineering](https://github.com/prabakaranc98/decision-engineering) | Engineer the decision itself — match method to stakes, not the biggest model |
+| ![craft](https://img.shields.io/badge/research%20craft-455A64?style=flat-square) ![honest](https://img.shields.io/badge/honest%20evals-546E7A?style=flat-square) | [how-to-do-ai-research-2026](https://github.com/prabakaranc98/how-to-do-ai-research-2026) | Public research-craft lab: how to run honest experiments |
+| ![loops](https://img.shields.io/badge/behavioural%20loops-00838F?style=flat-square) ![builds](https://img.shields.io/badge/curriculum-006064?style=flat-square) | [nthExperiment](https://github.com/prabakaranc98/nthExperiment) | Self-directed experimentation platform (curriculum + builds) |
+
+**Frontier 2 capabilities:** `evaluation harnesses` `simulated users` `grounded checks` `agent systems in production` `NL2SQL` `agentic BI` `cost-to-outcome routing` `decision science` `geospatial ML`
 
 ---
 
 ## Background
 
-- **Nile Global** — Agentic BI / NL-to-SQL over network telemetry (LangGraph, DSPy, evaluation harness)
-- **Informatica** — Production multi-agent customer experience & AIOps (60% of P2/P3 cases self-served)
-- **Nova AI** — Founding AI lead; clinical document intelligence, continued pre-training + post-training
-- **Captain Fresh** — Geospatial ML / Earth observation for aquaculture (YOLOv8 + SAM, F1 0.92)
-- **Mu Sigma** — Forward-deployed ML lead on large enterprise decision systems
+| Org | Stickers | Role statement |
+|-----|----------|----------------|
+| **Nile Global** | ![agents](https://img.shields.io/badge/agents-37474F?style=flat-square) ![evals](https://img.shields.io/badge/evals-2E7D32?style=flat-square) ![NL2SQL](https://img.shields.io/badge/NL2SQL-1565C0?style=flat-square) | Agentic BI / NL-to-SQL over network telemetry — LangGraph, DSPy, evaluation harness, simulated users |
+| **Informatica** | ![production](https://img.shields.io/badge/production-1B5E20?style=flat-square) ![AIOps](https://img.shields.io/badge/AIOps-00695C?style=flat-square) | Production multi-agent CX & AIOps — **~60% of P2/P3 cases self-served** |
+| **Nova AI** | ![founding](https://img.shields.io/badge/founding%20AI%20lead-6A1B9A?style=flat-square) ![CPT](https://img.shields.io/badge/continued%20pre--training-7B1FA2?style=flat-square) | Clinical document intelligence; continued pre-training + post-training |
+| **Captain Fresh** | ![EO](https://img.shields.io/badge/Earth%20observation-1565C0?style=flat-square) ![CV](https://img.shields.io/badge/YOLOv8%20%2B%20SAM-0D47A1?style=flat-square) ![F1](https://img.shields.io/badge/F1%200.92-2E7D32?style=flat-square) | Geospatial ML for aquaculture; guidance for fishers & farmers |
+| **Mu Sigma** | ![FDE](https://img.shields.io/badge/forward--deployed-7C4A02?style=flat-square) ![decisions](https://img.shields.io/badge/decision%20science-E65100?style=flat-square) | Forward-deployed ML lead on enterprise decision systems |
+
+---
+
+## Currently curious about
+
+![post-training](https://img.shields.io/badge/post--training-EE4C2C?style=for-the-badge)
+![eval harnesses](https://img.shields.io/badge/evaluation%20harnesses-2E7D32?style=for-the-badge)
+![world models](https://img.shields.io/badge/world%20models-AD1457?style=for-the-badge)
+![causal discovery](https://img.shields.io/badge/causal%20discovery-6A1B9A?style=for-the-badge)
+![interpretability](https://img.shields.io/badge/mechanistic%20interpretability-5D4037?style=for-the-badge)
+![multi-agent](https://img.shields.io/badge/multi--agent%20systems-C62828?style=for-the-badge)
+![cost-to-outcome](https://img.shields.io/badge/cost--to--outcome-E65100?style=for-the-badge)
+![FDE](https://img.shields.io/badge/forward--deployed%20engineering-7C4A02?style=for-the-badge)
 
 ---
 
 ## Activity
 
+<div align="center">
+
 [![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app?user=prabakaranc98&theme=react&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
 
 ![Prabakaran's GitHub stats](https://github-readme-stats.vercel.app/api?username=prabakaranc98&show_icons=true&theme=react&hide_border=true&count_private=true)
 
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=prabakaranc98&layout=compact&theme=react&hide_border=true&langs_count=8)
+
+[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=prabakaranc98&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=8)](https://github.com/ryo-ma/github-profile-trophy)
+
+</div>
+
 ---
 
-🌐 [pracha.me](https://pracha.me) · 📓 [daily.pracha.me](https://prabakaranc98.github.io/daily.github.io)
+<div align="center">
+
+🌐 [pracha.me](https://pracha.me) · 📓 [daily.pracha.me](https://prabakaranc98.github.io/daily.github.io) · 🤗 [Hugging Face](https://huggingface.co/prabakaranchandran) · 💼 [LinkedIn](https://linkedin.com/in/prabakaranchandrantheds) · 𝕏 [@PraCha98](https://x.com/PraCha98)
+
+</div>
