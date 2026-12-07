@@ -3,10 +3,11 @@ Prabakaran Chandran (PraCha)
 Research Engineer · Applied Scientist (AI / ML / Data Science) · Engineer (AI / ML / Data Science)
 
 SEO keywords: research engineer, applied scientist, AI engineer, ML engineer, data scientist,
-data science engineer, AI ML data science, AI product, ML product, geospatial data products,
-document AI, agentic platform, evaluation harness, post-training, GRPO, SFT, DPO,
-causal discovery, agentic systems, foundation model engineering, cost-to-outcome,
-two frontiers of intelligence, Columbia MS Data Science, Bay Area AI jobs
+data science engineer, AI ML data science, AI Product & Systems Engineering, AI product,
+ML product, agent harness, evaluation observability, context engineering, inference cost,
+geospatial data products, document AI, agentic platform, evaluation harness, post-training,
+GRPO, SFT, DPO, causal discovery, agentic systems, foundation model engineering,
+cost-to-outcome, two frontiers of intelligence, Columbia MS Data Science, Bay Area AI jobs
 -->
 
 <div align="center">
@@ -33,7 +34,7 @@ two frontiers of intelligence, Columbia MS Data Science, Bay Area AI jobs
 ![Columbia MS DS](https://img.shields.io/badge/🎓-Columbia%20MS%20DS%20·%20Dec%202026-B9D9EB?style=flat-square&labelColor=274C77)
 ![Open to work](https://img.shields.io/badge/🟢-Open%20to%20RE%20·%20AS%20·%20Engineer%20(AI%20%2F%20ML%20%2F%20DS)-1B7F5A?style=flat-square)
 ![Bay Area](https://img.shields.io/badge/📍-Bay%20Area%20bound-5C6BC0?style=flat-square)
-![Product](https://img.shields.io/badge/📦-Product%20%26%20programs-5D4037?style=flat-square)
+![AI Product & Systems Engineering](https://img.shields.io/badge/📦-AI%20Product%20%26%20Systems%20Engineering-5D4037?style=flat-square)
 ![Public experiments](https://img.shields.io/badge/🧪-Public%20experiments%20%3E%20demos-6D4C41?style=flat-square)
 
 </div>
@@ -45,7 +46,7 @@ two frontiers of intelligence, Columbia MS Data Science, Bay Area AI jobs
 - **Research Engineer** — raise what models can do: post-training, discovery, world models, capability evals.
 - **Applied Scientist (AI / ML / Data Science)** — turn questions into measured experiments and honest results.
 - **Engineer (AI / ML / Data Science)** — ship harnesses, agents, and decision systems that hit a real outcome at the right cost.
-- **Product** — sit with users, define what ships, and carry models into products and programs people actually use.
+- **AI Product & Systems Engineering** — design and ship AI products and the systems behind them: harnesses, evals, context, serving cost, pipelines, reliability.
 
 Same loop both ways: define a measurable target, run, read the traces, improve. Public experiments over demos.
 
@@ -155,10 +156,12 @@ mindmap
 
 ![Frontier 2](https://img.shields.io/badge/Frontier%202-Building%20with%20intelligence-7C4A02?style=for-the-badge)
 ![Engineer](https://img.shields.io/badge/Craft-Engineer%20(AI%20%2F%20ML%20%2F%20Data%20Science)-BF360C?style=flat-square)
+![APSE](https://img.shields.io/badge/Craft-AI%20Product%20%26%20Systems%20Engineering-5D4037?style=flat-square)
 ![Cost](https://img.shields.io/badge/Moves-Cost%20of%20reliable%20outcome%20↓-E65100?style=flat-square)
 
 > Real-world **AI / ML / data science** systems: outcomes, evals, harnesses, routing, cost-to-outcome.  
-> **Question:** *how much intelligence is this task worth?*
+> **Question:** *how much intelligence is this task worth?*  
+> The product and systems craft behind this frontier is in [AI Product & Systems Engineering](#ai-product--systems-engineering).
 
 | Stickers | Project | Focus |
 |----------|---------|-------|
@@ -171,13 +174,31 @@ mindmap
 | ![craft](https://img.shields.io/badge/research%20craft-455A64?style=flat-square) ![honest](https://img.shields.io/badge/honest%20evals-546E7A?style=flat-square) | [how-to-do-ai-research-2026](https://github.com/prabakaranc98/how-to-do-ai-research-2026) | Public research-craft lab: how to run honest experiments |
 | ![loops](https://img.shields.io/badge/behavioural%20loops-00838F?style=flat-square) ![builds](https://img.shields.io/badge/curriculum-006064?style=flat-square) | [nthExperiment](https://github.com/prabakaranc98/nthExperiment) | Self-directed experimentation platform (curriculum + builds) |
 
-**Frontier 2 capabilities:** `engineer` `AI` `ML` `data science` `evaluation harnesses` `simulated users` `agent systems in production` `NL2SQL` `agentic BI` `cost-to-outcome routing` `decision science` `geospatial ML`
+**Frontier 2 capabilities:** `engineer` `AI` `ML` `data science` `AI Product & Systems Engineering` `evaluation harnesses` `simulated users` `agent systems in production` `NL2SQL` `agentic BI` `cost-to-outcome routing` `decision science` `geospatial ML`
 
 ---
 
-## Products & programs
+## AI Product & Systems Engineering
 
-Research and engineering matter when they become something a user can open. Across product companies and customer programs I have owned the loop from ambiguous ask → shipped surface → feedback.
+![APSE](https://img.shields.io/badge/AI%20Product%20%26%20Systems%20Engineering-5D4037?style=for-the-badge)
+![Frontier 2](https://img.shields.io/badge/Tied%20to-Building%20with%20the%20intelligence%20frontier-7C4A02?style=flat-square)
+![Loop](https://img.shields.io/badge/Loop-ask%20→%20system%20→%20product%20→%20feedback-455A64?style=flat-square)
+
+> Designing and shipping **AI products** and the **systems** behind them — agent harnesses, evaluation and observability, context engineering, serving and inference cost, data pipelines, reliability — and carrying models into products people use.  
+> This is the systems craft under [Building with the intelligence frontier](#building-with-the-intelligence-frontier).
+
+| Systems craft | Where it shows up |
+|---------------|-------------------|
+| ![harness](https://img.shields.io/badge/agent%20harnesses-37474F?style=flat-square) | **Nile Global** agentic BI / NL-to-SQL — LangGraph harness, agent memory, tool use over network telemetry |
+| ![evals](https://img.shields.io/badge/evaluation%20%26%20observability-2E7D32?style=flat-square) | Nile evaluation harness with simulated users; traces and outcome checks before the product surface ships |
+| ![context](https://img.shields.io/badge/context%20engineering-1565C0?style=flat-square) | [connected-frontiers](https://github.com/prabakaranc98/connected-frontiers) — crawl → extract → KG so agents retrieve what is grounded; Document AI / medical evidence at Nova |
+| ![serving](https://img.shields.io/badge/serving%20%26%20inference%20cost-455A64?style=flat-square) | Nova clinical document intelligence — own the models (continued pre-training + post-training) and serve them as product; cost-to-outcome thinking on every task |
+| ![pipelines](https://img.shields.io/badge/data%20pipelines-0277BD?style=flat-square) | Captain Fresh geospatial data products — satellite + field signals into guidance fishers and farmers could act on; Connected Frontiers ingestion |
+| ![reliability](https://img.shields.io/badge/reliability-1B5E20?style=flat-square) | Informatica production multi-agent CX / AIOps — knowledge-work agents as a live product surface, not a pilot |
+
+### Products & programs shipped
+
+Research and systems matter when they become something a user can open. Same employers and surfaces as above, listed as products and programs:
 
 | Product / program | Stickers | What it was |
 |-------------------|----------|-------------|
@@ -187,7 +208,7 @@ Research and engineering matter when they become something a user can open. Acro
 | **Nile Global — agentic analytics platform** | ![platform](https://img.shields.io/badge/platform-37474F?style=flat-square) ![NL2SQL](https://img.shields.io/badge/NL--to--SQL-1565C0?style=flat-square) ![evals](https://img.shields.io/badge/eval%20harness-2E7D32?style=flat-square) ![users](https://img.shields.io/badge/simulated%20users-558B2F?style=flat-square) | Agentic BI product layer over network telemetry — harness, memory, and evals as part of the platform |
 | **Mu Sigma — decision programs** | ![programs](https://img.shields.io/badge/client%20programs-7C4A02?style=flat-square) ![decisions](https://img.shields.io/badge/decision%20science-E65100?style=flat-square) ![GTM](https://img.shields.io/badge/proposals%20%26%20GTM-EF6C00?style=flat-square) ![lead](https://img.shields.io/badge/engagement%20lead-FF8F00?style=flat-square) | Enterprise decision programs across energy, manufacturing, CPG, retail — start from the decision the client has to make |
 
-**Product craft:** `user discovery` `ambiguous asks → clear outcomes` `evals as acceptance gates` `own vs rent the model` `field feedback loops` `practice building` `geospatial data products` `document AI` `agentic platforms`
+**AI Product & Systems Engineering craft:** `agent harnesses` `evaluation & observability` `context engineering` `serving & inference cost` `data pipelines` `reliability` `user discovery` `evals as acceptance gates` `own vs rent the model` `field feedback loops` `geospatial data products` `document AI` `agentic platforms`
 
 ---
 
@@ -213,7 +234,7 @@ Research and engineering matter when they become something a user can open. Acro
 ![multi-agent](https://img.shields.io/badge/multi--agent%20systems-C62828?style=for-the-badge)
 ![cost-to-outcome](https://img.shields.io/badge/cost--to--outcome-E65100?style=for-the-badge)
 ![engineering](https://img.shields.io/badge/AI%20%2F%20ML%20%2F%20DS%20engineering-7C4A02?style=for-the-badge)
-![product](https://img.shields.io/badge/AI%20products%20%26%20programs-5D4037?style=for-the-badge)
+![APSE](https://img.shields.io/badge/AI%20Product%20%26%20Systems%20Engineering-5D4037?style=for-the-badge)
 
 ---
 
